@@ -1,0 +1,234 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Elexadent Original Pink Brand Colors */
+  --primary: #FC73C3;
+  --primary-container: #d4277f;
+  --primary-light: #fd9fd5;
+  --primary-lighter: #fecae9;
+
+  --secondary: #0369A9;
+  --secondary-dark: #024a7a;
+  --tertiary: #0369A9;
+  --neutral-medium: #4a5568;
+  --neutral-light: #718096;
+
+  /* Surface Hierarchy — warm white / blush tones */
+  --surface: #fff8fc;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #fef0f8;
+  --surface-container: #fce7f3;
+  --surface-container-high: #f9d5ea;
+  --surface-container-highest: #f4b8d9;
+
+  /* On Colors */
+  --on-surface: #0369A9;
+  --on-primary: #ffffff;
+  --on-primary-fixed: #1A2B49;
+
+  /* Semantic Colors */
+  --error: #ba1a1a;
+  --success: #16a34a;       /* vivid green — for offer badges */
+  --warning: #d97706;       /* bright amber/yellow — for event highlights */
+
+  /* UI Colors */
+  --background: #ffffff;
+  --foreground: #1A2B49;
+  --card: #ffffff;
+  --card-foreground: #0369A9;
+  --popover: #ffffff;
+  --popover-foreground: #0369A9;
+  --primary-foreground: #ffffff;
+  --secondary-foreground: #ffffff;
+  --muted: #fef0f8;
+  --muted-foreground: #718096;
+  --accent: #fef0f8;
+  --accent-foreground: #0369A9;
+  --destructive: #ba1a1a;
+  --destructive-foreground: #ffffff;
+  --border: rgba(252, 115, 195, 0.15);
+  --input: transparent;
+  --input-background: #fff8fc;
+  --ring: #FC73C3;
+  --outline-variant: #4a5568;
+
+  /* Typography */
+  --font-display: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-label: 'Plus Jakarta Sans', sans-serif;
+
+  /* Spacing (8px system) */
+  --spacing-1: 0.5rem;   /* 8px */
+  --spacing-2: 1rem;      /* 16px */
+  --spacing-3: 1.5rem;    /* 24px */
+  --spacing-4: 2rem;      /* 32px */
+  --spacing-5: 2.5rem;    /* 40px */
+  --spacing-6: 3rem;      /* 48px */
+  --spacing-8: 4rem;      /* 64px */
+  --spacing-10: 5rem;     /* 80px */
+  --spacing-12: 6rem;     /* 96px */
+  --spacing-16: 8rem;     /* 128px */
+  --spacing-20: 10rem;    /* 160px */
+
+  /* Border Radius */
+  --radius-sm: 0.5rem;    /* 8px */
+  --radius-md: 0.75rem;   /* 12px */
+  --radius-lg: 1rem;      /* 16px */
+  --radius-xl: 1.5rem;    /* 24px */
+  --radius-2xl: 2rem;     /* 32px */
+
+  /* Shadows — warm pink tint */
+  --shadow-sm: 0 2px 8px rgba(252, 115, 195, 0.06);
+  --shadow-md: 0 4px 16px rgba(252, 115, 195, 0.10);
+  --shadow-lg: 0 8px 30px rgba(252, 115, 195, 0.14);
+  --shadow-xl: 0 12px 60px rgba(252, 115, 195, 0.18);
+}
+
+.dark {
+  --background: #024a7a;
+  --foreground: #fff8fc;
+  --card: #0369A9;
+  --card-foreground: #fff8fc;
+  --popover: #0369A9;
+  --popover-foreground: #fff8fc;
+  --primary: #fd9fd5;
+  --primary-foreground: #0369A9;
+  --secondary: #024a7a;
+  --secondary-foreground: #fff8fc;
+  --muted: #024a7a;
+  --muted-foreground: #a0aec0;
+  --accent: #024a7a;
+  --accent-foreground: #fff8fc;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(252, 115, 195, 0.15);
+  --input: #0369A9;
+  --ring: #fd9fd5;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-primary-light: var(--primary-light);
+  --color-primary-lighter: var(--primary-lighter);
+  --color-secondary: var(--secondary);
+  --color-secondary-dark: var(--secondary-dark);
+  --color-tertiary: var(--tertiary);
+  --color-neutral-medium: var(--neutral-medium);
+  --color-neutral-light: var(--neutral-light);
+  --color-surface: var(--surface);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-on-surface: var(--on-surface);
+  --color-on-primary: var(--on-primary);
+  --color-error: var(--error);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-ring: var(--ring);
+  --color-outline-variant: var(--outline-variant);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html {
+    font-size: 16px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    color: var(--on-surface);
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  h4 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  h5 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  h6 {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  p {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--neutral-medium);
+  }
+
+  label {
+    font-family: var(--font-label);
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.05em;
+  }
+
+  button {
+    font-family: var(--font-body);
+    font-weight: 500;
+  }
+
+  input, textarea {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+}
